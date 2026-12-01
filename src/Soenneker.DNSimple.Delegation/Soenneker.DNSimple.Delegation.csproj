@@ -52,6 +52,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.DNSimple.OpenApiClientUtil" Version="11.0.674" />
+        <PackageReference Include="Soenneker.DNSimple.OpenApiClientUtil" Version="11.0.675" />
     </ItemGroup>
 </Project>
